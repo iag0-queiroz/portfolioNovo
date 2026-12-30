@@ -45,7 +45,7 @@ img/        Imagens do portfólio
 
 ## Imagens
 
-- `img/treecko.png`: mascote ilustrativo do portfólio.
+- `img/lagarto-cordel.svg`: mascote lagarto original em SVG.
 - `img/falcons.png`: fotografia da equipe FTC Falcons.
 - `img/colossus.jpg`: fotografia do robô da equipe FRC Colossus.
 - `img/portmind.png`: captura do painel complementar PortMind.
@@ -58,7 +58,6 @@ Em publicação. O projeto está publicado no Vercel em `https://portfolio-novo-
 
 ## Próximos passos
 
-- Substituir o mascote Treecko por um lagarto próprio em SVG.
 - Revisar o conteúdo das seções de projetos.
 - Melhorar a metadescrição e o compartilhamento social.
 
